@@ -1,8 +1,8 @@
-**Overview: **
+**Overview:**
 
 This repository contains the source code for the Personal Financial Planner application developed using Swift and SwiftUI. The system allows students to manage accounts and transactions using a layered architecture separating UI, logic, and data.
 
-**Groups in the Source Code: **
+**Groups in the Source Code:**
 
 - model: Contains core data classes such as Student, Budget, Account, and Transaction
 - repository: Handles data access and storage logic (includes StudentRepository and StudentRepositoryStub)
