@@ -1,4 +1,0 @@
-- model: Contains core data classes such as Student, Budget, Account, and Transaction
-- repository: Contains data access classes including StudentRepository and StudentRepositoryStub
-- service: Contains the FinancialService class, which implements business logic and coordinates between the UI and repository
-- ui: Contains SwiftUI user interface component (ContentView)
